@@ -1,0 +1,166 @@
+{
+  "InputCollect": {
+    "date_var": ["DATE"],
+    "dayInterval": [7],
+    "intervalType": ["week"],
+    "dep_var": ["revenue"],
+    "dep_var_type": ["revenue"],
+    "prophet_vars": ["trend", "season", "holiday"],
+    "prophet_signs": ["default", "default", "default"],
+    "prophet_country": ["DE"],
+    "context_vars": ["competitor_sales"],
+    "context_signs": ["default"],
+    "paid_media_vars": ["tv_S", "radio_S", "paid_search_S"],
+    "paid_media_signs": ["positive", "positive", "positive"],
+    "paid_media_spends": ["tv_S", "radio_S", "paid_search_S"],
+    "mediaVarCount": [3],
+    "exposure_vars": [],
+    "all_media": ["tv_S", "radio_S", "paid_search_S"],
+    "all_ind_vars": ["trend", "season", "holiday", "competitor_sales", "tv_S", "radio_S", "paid_search_S"],
+    "unused_vars": [],
+    "window_start": ["2016-01-03"],
+    "rollingWindowStartWhich": [1],
+    "window_end": ["2019-12-22"],
+    "rollingWindowEndWhich": [208],
+    "rollingWindowLength": [208],
+    "refreshAddedStart": ["2016-01-03"],
+    "adstock": ["geometric"],
+    "hyperparameters": {
+      "radio_S_alphas": [0.5, 3],
+      "radio_S_gammas": [0.3, 1],
+      "radio_S_thetas": [0.1, 0.4],
+      "paid_search_S_alphas": [0.5, 3],
+      "paid_search_S_gammas": [0.3, 1],
+      "paid_search_S_thetas": [0.1, 0.4],
+      "tv_S_alphas": [0.5, 3],
+      "tv_S_gammas": [0.3, 1],
+      "tv_S_thetas": [0.3, 0.8],
+      "train_size": [0.5, 0.8]
+    },
+    "calibration_input": {},
+    "custom_params": [],
+    "version": ["Robyn (stable) v3.9.0 [R-4.2.3]"]
+  },
+  "ExportedModel": {
+    "select_model": ["1_23_1"],
+    "ts_validation": [true],
+    "summary": [
+      {
+        "variable": "(Intercept)",
+        "coef": 176225935.2478,
+        "decompPer": 1.8227,
+        "decompAgg": 36654994531.5424
+      },
+      {
+        "variable": "trend",
+        "coef": -1.2988,
+        "decompPer": -1.292,
+        "decompAgg": -25983723265.8822
+      },
+      {
+        "variable": "season",
+        "coef": 0.3001,
+        "decompPer": -0.0006,
+        "decompAgg": -11074181.8644
+      },
+      {
+        "variable": "holiday",
+        "coef": 0.0004,
+        "decompPer": -1.6685e-06,
+        "decompAgg": -33555.17
+      },
+      {
+        "variable": "competitor_sales",
+        "coef": 4.7847,
+        "decompPer": 0.3289,
+        "decompAgg": 6614993308.6781
+      },
+      {
+        "variable": "tv_S",
+        "coef": 19064129.405,
+        "decompPer": 0.0715,
+        "decompAgg": 1438312060.7212,
+        "performance": 7.5905,
+        "mean_response": 6076967.6344,
+        "mean_spend": 2105437.7889,
+        "boot_mean": 5.4345,
+        "ci_low": 2.2418,
+        "ci_up": 8.6275
+      },
+      {
+        "variable": "radio_S",
+        "coef": 20931780.1373,
+        "decompPer": 0.0193,
+        "decompAgg": 387640780.2384,
+        "performance": 228.8534,
+        "mean_response": 5384015.0697,
+        "mean_spend": 36039.1271,
+        "boot_mean": 165.2962,
+        "ci_low": 51.6047,
+        "ci_up": 279.9533
+      },
+      {
+        "variable": "paid_search_S",
+        "coef": 22251209.5053,
+        "decompPer": 0.0502,
+        "decompAgg": 1009448101.1919,
+        "performance": 17.0128,
+        "mean_response": 3442586.6582,
+        "mean_spend": 337129,
+        "boot_mean": 15.1538,
+        "ci_low": 9.9582,
+        "ci_up": 20.3606
+      }
+    ],
+    "errors": [
+      {
+        "rsq_train": 0.8746,
+        "rsq_val": 0.8642,
+        "rsq_test": 0.8476,
+        "nrmse_train": 0.0912,
+        "nrmse_val": 0.5264,
+        "nrmse_test": 0.5926,
+        "nrmse": 0.5264,
+        "decomp.rssd": 0.3052,
+        "mape": 0
+      }
+    ],
+    "hyper_values": {
+      "lambda": [28129522.5613],
+      "paid_search_S_alphas": [1.519],
+      "paid_search_S_gammas": [0.8177],
+      "paid_search_S_thetas": [0.3792],
+      "radio_S_alphas": [0.766],
+      "radio_S_gammas": [0.9592],
+      "radio_S_thetas": [0.3297],
+      "train_size": [0.7169],
+      "tv_S_alphas": [0.5441],
+      "tv_S_gammas": [0.9357],
+      "tv_S_thetas": [0.7311]
+    },
+    "hyper_updated": {
+      "paid_search_S_alphas": [0.5, 3],
+      "paid_search_S_gammas": [0.3, 1],
+      "paid_search_S_thetas": [0.1, 0.4],
+      "radio_S_alphas": [0.5, 3],
+      "radio_S_gammas": [0.3, 1],
+      "radio_S_thetas": [0.1, 0.4],
+      "tv_S_alphas": [0.5, 3],
+      "tv_S_gammas": [0.3, 1],
+      "tv_S_thetas": [0.3, 0.8],
+      "lambda": [0, 1],
+      "train_size": [0.5, 0.8]
+    },
+    "calibration_constraint": [0.1],
+    "cores": [11],
+    "iterations": [500],
+    "trials": [5],
+    "intercept_sign": ["non_negative"],
+    "nevergrad_algo": ["TwoPointsDE"],
+    "add_penalty_factor": [false],
+    "seed": [123],
+    "pareto_fronts": [6],
+    "hyper_fixed": [false],
+    "plot_folder": ["C:/Users/USER/Desktop/Robyn_202304210240_init/"]
+  }
+}

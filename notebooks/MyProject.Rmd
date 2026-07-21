@@ -1,0 +1,19 @@
+---
+output:
+  html_document: default
+  word_document: default
+  pdf_document: default
+---
+# **Automated MMM on Google's AMSS**
+
+## Explatory Data Analysis
+
+```{r}
+
+data <- read.csv("simulated_marketing_data.csv")
+data("dt_prophet_holidays")
+
+head(data)
+tail(data)
+
+```
